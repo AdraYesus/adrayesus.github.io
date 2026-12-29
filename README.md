@@ -1,54 +1,76 @@
-# Adrael Daniel | Personal portfolio
+# Adrael Daniel — Personal Portfolio
 
-React + TypeScript + Vite; no server, analytics, third-party fonts, forms or tracking. Designed to work in a GitHub Pages user account repository or a project repository.
+Personal portfolio of an independent software and systems engineer specializing in software architecture, CRM, RevOps, automation, API integrations, and digital product design.
 
-## Review before publication
+**Live website:** [adrayesus.github.io](https://adrayesus.github.io/)
 
-- Confirm the professional biography, role in each project, and project status.
-- The AMIMAS and Aureon graphics are original anonymized explanatory diagrams, not internal screenshots.
-- The AMIMAS dashboard visualization is an AI-assisted interface study based on the implemented system and uses illustrative stock, QA and sales data. It is not a screenshot of the original operating dashboard. Confirm permission before adding real screenshots or operational data.
-- GitHub and LinkedIn links are included; personal email is omitted until authorized.
-- Keep project descriptions and outcomes aligned with the work performed; verify any added metrics before publication.
-- Replace copyright year if appropriate.
+[![Deployment](https://github.com/AdraYesus/adrayesus.github.io/actions/workflows/pages.yml/badge.svg)](https://github.com/AdraYesus/adrayesus.github.io/actions/workflows/pages.yml)
 
-## Run locally
+## Featured Projects
 
-Install Node.js 22 on your Windows PC. Extract the archive, open the folder in VS Code, then run:
+| Project | Focus |
+| --- | --- |
+| [RetryLedger](https://github.com/AdraYesus/retryledger) | Open-source execution reliability |
+| AMIMAS | Integrated business management and operational automation |
+| Aureon | Algorithmic trading architecture and risk management |
 
-```powershell
-npm install
+The portfolio also features an AI-assisted AMIMAS dashboard visualization using illustrative operational data.
+
+## Technology Stack
+
+- React
+- TypeScript
+- Vite
+- CSS
+- GitHub Actions
+- GitHub Pages
+
+## Features
+
+- Responsive desktop and mobile layouts
+- Accessible navigation
+- Engineering case studies
+- Operational dashboard visualization
+- Lightweight static architecture
+- Automated build and deployment workflow
+
+## Local Development
+
+Requirements: Node.js 22 or later, npm, and Git.
+
+```bash
+npm ci
 npm run dev
 ```
 
-Open the local URL printed by Vite. Build and preview:
+## Production Build
 
-```powershell
+```bash
 npm run build
 npm run preview
 ```
 
-Commit the generated package-lock.json after successful installation. A standalone preview HTML file is included outside the source folder for no-install review. It mirrors the static JSX content and CSS but is not the production React build.
+Production assets are generated in the `dist` directory.
 
-## Deployment (only after Adrael approves)
+## Deployment
 
-1. Check whether the GitHub account already has an `AdraYesus.github.io` repository. If not, create a public repository with that exact name.
-2. Open the extracted source folder and initialize Git if needed:
+The website is hosted on GitHub Pages using GitHub Actions.
 
-```powershell
-git init
-git add .
-git commit -m "Build personal portfolio"
-git branch -M main
-git remote add origin https://github.com/AdraYesus/AdraYesus.github.io.git
-git push -u origin main
-```
-
-Do not overwrite an existing repository; inspect its contents first and merge safely.
-3. In GitHub repository Settings > Pages, choose GitHub Actions as the source. Run the included workflow manually from the Actions tab. It has no automatic push trigger, so pushing source alone does not publish the site.
-4. After the workflow succeeds, open the URL reported by the deployment job (normally https://adrayesus.github.io/). Confirm desktop/mobile layout, links, keyboard access and project claims before sharing it anywhere.
+Deployment is triggered manually through the Deploy portfolio to GitHub Pages workflow.
 
 ## Validation
 
-The authoring workspace blocks npm registry access, so dependency installation and the React production build could not be executed here. Run the commands above in a network-enabled environment first. The standalone preview is suitable for immediate visual review, not proof that the React code built successfully.
+- TypeScript compilation: Passed
+- Vite production build: Passed
+- GitHub Actions build: Passed
+- GitHub Pages deployment: Passed
 
-Official GitHub Pages source configuration: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+## Connect
+
+- [Portfolio](https://adrayesus.github.io/)
+- [GitHub](https://github.com/AdraYesus)
+- [LinkedIn](https://www.linkedin.com/in/adrajesus)
+
+---
+
+Copyright © 2026 Adrael Daniel Girma. All rights reserved.
